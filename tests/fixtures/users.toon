@@ -1,0 +1,4 @@
+users[3]{id,username,active}:
+  1,alice,true
+  2,bob,false
+  3,charlie,true

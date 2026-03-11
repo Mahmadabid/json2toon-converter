@@ -1,0 +1,17 @@
+# Exclude source maps from the npm package
+**/*.map
+
+# Exclude tests and fixtures
+tests/
+test_output.txt
+
+# Exclude source code if you only want to ship dist
+# (though shipping src/ is often good practice)
+# src/
+
+# Exclude configs
+tsup.config.ts
+tsconfig.json
+generate_fixtures.mjs
+.gitignore
+.npmignore

@@ -1,0 +1,7 @@
+city: San Francisco
+forecast[5]{day,tempC,rain}:
+  Monday,15,false
+  Tuesday,14,true
+  Wednesday,16,false
+  Thursday,18,false
+  Friday,17,true

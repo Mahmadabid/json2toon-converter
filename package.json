@@ -1,0 +1,61 @@
+{
+  "name": "json2toon-converter",
+  "version": "1.0.0",
+  "description": "Convert between JSON and TOON (Token-Oriented Object Notation) formats. Lossless, bidirectional, and LLM-friendly.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "json",
+    "toon",
+    "converter",
+    "llm",
+    "token",
+    "encoding",
+    "serialization",
+    "compact",
+    "data-format",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@toon-format/toon": "^2.1.0"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "files": [
+    "dist/",
+    "src/"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mahmadabid/json2toon-converter.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mahmadabid/json2toon-converter/issues"
+  },
+  "homepage": "https://github.com/mahmadabid/json2toon-converter#readme"
+}

@@ -1,0 +1,13 @@
+{
+  "description": "This dataset heavily uses commas, colons, quotes and special characters in strings.",
+  "data": [
+    { "key": "msg1", "value": "Hello, world!" },
+    { "key": "msg2", "value": "Item 1, Item 2, Item 3" },
+    { "key": "msg3", "value": "Time: 12:00 PM, Location: Earth" },
+    { "key": "msg4", "value": "\"Quotes\", 'Single Quotes', `Backticks`" },
+    { "key": "msg5", "value": "A, B: C; D" },
+    { "key": "msg6", "value": ",,,,,,,,,,," },
+    { "key": "msg7", "value": "Line1\nLine2\nLine3, with comma" },
+    { "key": "msg8", "value": "   padded string, with comma   " }
+  ]
+}

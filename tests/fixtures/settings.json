@@ -1,0 +1,12 @@
+{
+  "theme": "dark",
+  "notifications": {
+    "email": true,
+    "push": false,
+    "sms": {
+      "enabled": false,
+      "number": null
+    }
+  },
+  "tags": ["urgent", "review", "archived"]
+}

@@ -1,0 +1,13 @@
+{
+  "orderId": "ORD-12345",
+  "customer": {
+    "name": "Jane Doe",
+    "email": "jane@example.com"
+  },
+  "items": [
+    { "sku": "A1", "price": 10.5, "quantity": 2 },
+    { "sku": "B2", "price": 5.0, "quantity": 5 },
+    { "sku": "C3", "price": 99.99, "quantity": 1 }
+  ],
+  "isPaid": true
+}

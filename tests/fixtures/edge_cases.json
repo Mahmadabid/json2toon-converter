@@ -1,0 +1,20 @@
+{
+  "edge_cases": [
+    { "val_string": "", "desc": "empty string" },
+    { "val_string": "true", "desc": "boolean as string" },
+    { "val_string": "null", "desc": "null as string" },
+    { "val_string": "42", "desc": "number as string" },
+    { "val_string": "05", "desc": "number with leading zero" },
+    { "val_string": "   spaced   ", "desc": "leading and trailing spaces" },
+    { "val_string": "-", "desc": "dash" },
+    { "val_string": "-1.5", "desc": "negative number as string" },
+    { "val_num": -1.5, "desc": "actual negative number" },
+    { "val_num": 0, "desc": "zero" },
+    { "val_null": null, "desc": "actual null" },
+    { "val_bool": false, "desc": "actual false" },
+    { "val_string": ":", "desc": "colon" },
+    { "val_string": "\"", "desc": "quote" },
+    { "val_string": "\\", "desc": "backslash" },
+    { "val_string": "line1\nline2", "desc": "newline" }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "multi_table": [
+    {
+      "metadata": {
+        "exportId": "EXP-99120",
+        "timestamp": "2026-03-11T09:15:00Z"
+      },
+      "users": [
+        { "id": 101, "name": "Alice, Admin", "role": "admin", "active": true },
+        { "id": 102, "name": "Bob O'Connor", "role": "user", "active": false }
+      ],
+      "metrics": [
+        { "date": "2026-03-01", "logins": 142, "errors": 3 },
+        { "date": "2026-03-02", "logins": 158, "errors": 0 },
+        { "date": "2026-03-03", "logins": null, "errors": null }
+      ],
+      "tags": ["prod", "us-east-1", "stable"]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": {
+    "name": "User Activity Log (Q1)",
+    "records": [
+      { "id": "A001", "action": "LOGIN", "status": "SUCCESS", "latencyMs": 12 },
+      { "id": "A002", "action": "VIEW_DASHBOARD", "status": "SUCCESS", "latencyMs": 45 },
+      { "id": "A003", "action": "UPDATE_PROFILE", "status": "ERROR", "latencyMs": 1205 },
+      { "id": "A004", "action": "LOGOUT", "status": "SUCCESS", "latencyMs": 8 },
+      { "id": "A005", "action": "LOGIN", "status": "SUCCESS", "latencyMs": 15 },
+      { "id": "A006", "action": "VIEW_ITEM", "status": "SUCCESS", "latencyMs": 33 },
+      { "id": "A007", "action": "ADD_TO_CART", "status": "SUCCESS", "latencyMs": 56 },
+      { "id": "A008", "action": "CHECKOUT", "status": "PENDING", "latencyMs": 890 },
+      { "id": "A009", "action": "PAYMENT", "status": "ERROR", "latencyMs": 4050 },
+      { "id": "A010", "action": "LOGOUT", "status": "SUCCESS", "latencyMs": 11 },
+      { "id": "A011", "action": "LOGIN", "status": "SUCCESS", "latencyMs": 14 },
+      { "id": "A012", "action": "VIEW_DASHBOARD", "status": "SUCCESS", "latencyMs": 42 },
+      { "id": "A013", "action": "SEARCH", "status": "SUCCESS", "latencyMs": 112 },
+      { "id": "A014", "action": "SEARCH", "status": "SUCCESS", "latencyMs": 98 },
+      { "id": "A015", "action": "VIEW_ITEM", "status": "SUCCESS", "latencyMs": 35 },
+      { "id": "A016", "action": "ADD_TO_CART", "status": "SUCCESS", "latencyMs": 60 },
+      { "id": "A017", "action": "VIEW_CART", "status": "SUCCESS", "latencyMs": 22 },
+      { "id": "A018", "action": "CHECKOUT", "status": "SUCCESS", "latencyMs": 750 },
+      { "id": "A019", "action": "PAYMENT", "status": "SUCCESS", "latencyMs": 2100 },
+      { "id": "A020", "action": "ORDER_CONFIRM", "status": "SUCCESS", "latencyMs": 45 },
+      { "id": "A021", "action": "LOGOUT", "status": "SUCCESS", "latencyMs": 10 }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+description: "This dataset heavily uses commas, colons, quotes and special characters in strings."
+data[8]{key,value}:
+  msg1,"Hello, world!"
+  msg2,"Item 1, Item 2, Item 3"
+  msg3,"Time: 12:00 PM, Location: Earth"
+  msg4,"\"Quotes\", 'Single Quotes', `Backticks`"
+  msg5,"A, B: C; D"
+  msg6,",,,,,,,,,,,"
+  msg7,"Line1\nLine2\nLine3, with comma"
+  msg8,"   padded string, with comma   "

@@ -1,0 +1,12 @@
+multi_table[1]:
+  - metadata:
+      exportId: EXP-99120
+      timestamp: "2026-03-11T09:15:00Z"
+    users[2]{id,name,role,active}:
+      101,"Alice, Admin",admin,true
+      102,Bob O'Connor,user,false
+    metrics[3]{date,logins,errors}:
+      2026-03-01,142,3
+      2026-03-02,158,0
+      2026-03-03,null,null
+    tags[3]: prod,us-east-1,stable

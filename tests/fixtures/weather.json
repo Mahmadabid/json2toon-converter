@@ -1,0 +1,10 @@
+{
+  "city": "San Francisco",
+  "forecast": [
+    { "day": "Monday", "tempC": 15, "rain": false },
+    { "day": "Tuesday", "tempC": 14, "rain": true },
+    { "day": "Wednesday", "tempC": 16, "rain": false },
+    { "day": "Thursday", "tempC": 18, "rain": false },
+    { "day": "Friday", "tempC": 17, "rain": true }
+  ]
+}

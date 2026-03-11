@@ -1,0 +1,36 @@
+{
+  "project": {
+    "name": "SuperNova",
+    "details": {
+      "version": "1.0.0-beta",
+      "config": {
+        "networking": {
+          "ports": [80, 443, 8080],
+          "allowedIPs": ["192.168.1.1", "10.0.0.1"],
+          "proxy": {
+            "enabled": true,
+            "host": "localhost",
+            "port": 3128,
+            "auth": {
+              "user": "admin",
+              "pass": "super_secret"
+            }
+          }
+        },
+        "features": {
+          "flags": {
+            "newUI": true,
+            "betaFeatures": false,
+            "experimentalRouting": true
+          }
+        }
+      }
+    },
+    "members": [
+      { "id": 1, "role": "admin" },
+      { "id": 2, "role": "editor" },
+      { "id": 3, "role": "viewer" },
+      { "id": 4, "role": "editor" }
+    ]
+  }
+}

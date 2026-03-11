@@ -1,0 +1,25 @@
+project:
+  name: SuperNova
+  details:
+    version: 1.0.0-beta
+    config:
+      networking:
+        ports[3]: 80,443,8080
+        allowedIPs[2]: 192.168.1.1,10.0.0.1
+        proxy:
+          enabled: true
+          host: localhost
+          port: 3128
+          auth:
+            user: admin
+            pass: super_secret
+      features:
+        flags:
+          newUI: true
+          betaFeatures: false
+          experimentalRouting: true
+  members[4]{id,role}:
+    1,admin
+    2,editor
+    3,viewer
+    4,editor
